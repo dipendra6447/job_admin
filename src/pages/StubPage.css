@@ -1,0 +1,40 @@
+/* ============================================
+   Stub Page Styles — Shared by all stub pages
+   ============================================ */
+
+.stub-page-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  border: 1px solid rgba(0, 0, 0, 0.04);
+  padding: var(--space-10);
+  text-align: center;
+}
+
+.stub-page-icon {
+  font-size: 4rem;
+  margin-bottom: var(--space-4);
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  opacity: 0.6;
+}
+
+.stub-page-title {
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  color: var(--gray-800);
+  margin-bottom: var(--space-2);
+}
+
+.stub-page-description {
+  font-size: var(--font-size-sm);
+  color: var(--gray-500);
+  max-width: 400px;
+}
